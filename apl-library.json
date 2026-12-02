@@ -1,0 +1,18 @@
+{
+  "name": "docformatter",
+  "version": "1.0.0",
+  "title": "مكتبة docformatter للغة APL",
+  "description": "تنسيق نصوص التوثيق. كلمات عربية للغة APL تلف حزمة docformatter.",
+  "entry": "docformatter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docformatter"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docformatter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docformatter"
+}
